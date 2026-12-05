@@ -12,9 +12,9 @@
     "unityInterstitial": "Interstitial_Android",
     "unityRewarded": "Rewarded_Android",
     "reviewpopup": "yes",
-    "suspended": "no",
-    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/Dandypixel2026/refs/heads/main/icoon.png",
-    "suspended_link": "https://play.google.com/store/apps/details?id=com.BekoCanGames.GooGooGagaScaryFactory",
+    "suspended": "yes",
+    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/dandypixel/refs/heads/main/icon-512x512a.png",
+    "suspended_link": "https://play.google.com/store/apps/details?id=com.dandypixel.dream.life.world",
     "suspended_message": "We have a new build — tap the image to download it."
   }
 }
