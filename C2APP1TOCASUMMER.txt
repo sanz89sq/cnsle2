@@ -15,8 +15,8 @@
     "html": "yes",
     "reviewpopup": "yes",
     "suspended": "yes",
-    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/cnsle2/refs/heads/main/ic_launcher-web.png",
-    "suspended_link": "https://play.google.com/store/apps/details?id=com.dandypixel.tocawallpaper",
+    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/dandypixel/refs/heads/main/icon-512x512a.png",
+    "suspended_link": "https://play.google.com/store/apps/details?id=com.dandypixel.dream.life.world",
     "suspended_message": "We have a new build — tap the image to download it."
   }
 }
