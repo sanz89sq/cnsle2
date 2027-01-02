@@ -33,9 +33,9 @@
     "merchpng2": "https://raw.githubusercontent.com/sanz89sq/cnsle2/refs/heads/main/shirt2.png",
     "merchpng3": "https://raw.githubusercontent.com/sanz89sq/cnsle2/refs/heads/main/shirt3.png",
 
-    "suspended": "yes",
-    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/Cnsle12/refs/heads/main/forsaken.jpg",
-    "suspended_link": "https://play.google.com/store/apps/details?id=com.fravikon.forsakenhd",
+     "suspended": "yes",
+    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/Cnsle6/refs/heads/main/playstore-iconq.png",
+    "suspended_link": "https://play.google.com/store/apps/details?id=com.ryozaki.forsakenhd",
     "suspended_message": "A new update is available! Don’t miss it—tap the image to download now."
   }
 }
