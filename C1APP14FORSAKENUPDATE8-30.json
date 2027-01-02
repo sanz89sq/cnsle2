@@ -53,9 +53,9 @@
     "merchpng2": "https://raw.githubusercontent.com/sanz89sq/Cnsle12/refs/heads/main/a.png",
     "merchpng3": "https://raw.githubusercontent.com/sanz89sq/Cnsle12/refs/heads/main/b.png",
 
-    "suspended": "no",
-    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/Dandypixel2026/refs/heads/main/icoon.png",
-    "suspended_link": "https://play.google.com/store/apps/details?id=com.BekoCanGames.GooGooGagaScaryFactory",
+    "suspended": "yes",
+    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/Cnsle6/refs/heads/main/playstore-iconq.png",
+    "suspended_link": "https://play.google.com/store/apps/details?id=com.ryozaki.forsakenhd",
     "suspended_message": "We have a new build — tap the image to download it."
   }
 }
